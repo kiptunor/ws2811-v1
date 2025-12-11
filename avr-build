@@ -1,0 +1,6 @@
+#/bin/bash
+
+
+
+platformio run --target upload
+avrdude -v -patmega328p -carduino -P/dev/ttyACM0 -b115200 -D -Uflash:w:.pio/build/uno/firmware.hex:i
